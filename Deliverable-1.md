@@ -81,3 +81,84 @@ Below are key acronyms and definitions used in this document:
 - **AI-NeedJob**: "AI, I Need a Job". Our slogan.
 
 ---
+## References
+---
+## External interfaces
+
+### Interface: Authentication Interface
+- **Name of item**: Authentication Interface  
+- **Description of purpose**: Allows users to sign up and log in to the platform using their credentials.  
+- **Source of input or destination of output**: The user provides credentials through the web interface; the system verifies these against the user database.  
+- **Valid range, accuracy, and/or tolerance**: The username must be an alphanumeric string between 3 and 20 characters; the password must be between 8 and 16 characters and follow security rules.  
+- **Units of measure**: Not applicable (text).  
+- **Timing**: Processed in real-time when the authentication form is submitted.  
+- **Relationships to other inputs/outputs**: Related to the profile management interface and the user database.  
+- **Screen formats/organization**: Text fields for username and password, submit/register buttons, error or success messages.  
+- **Window formats/organization**: Part of the main application interface, accessible from the homepage or a modal pop-up window.  
+- **Data formats**: Text and JSON for communication between frontend and backend.  
+- **Command formats**: HTTP request with JSON payload for sign-up/log-in.  
+- **End messages**: Success messages like "Login successful" or errors like "Invalid credentials."
+
+---
+
+### Interface: CV Upload Interface
+- **Name of item**: CV Upload Interface  
+- **Description of purpose**: Allows users to upload their CV in a format that supports text extraction (PDF, TXT, DOCX).  
+- **Source of input or destination of output**: Input from the user via the web interface; the file is processed and stored on the server for text extraction.  
+- **Valid range, accuracy, and/or tolerance**: PDF, TXT, and DOCX files with a maximum size of 5MB.  
+- **Units of measure**: File size in megabytes (MB).  
+- **Timing**: Processed in real-time when the file is uploaded.  
+- **Relationships to other inputs/outputs**: Related to the custom CV generation interface and user data storage.  
+- **Screen formats/organization**: File upload button with a drag-and-drop area, along with a confirmation message after the upload.  
+- **Window formats/organization**: Part of the user profile or CV creation section.  
+- **Data formats**: PDF, DOCX, TXT for input; JSON for status communication with the server.  
+- **Command formats**: HTTP POST request with attached files.  
+- **End messages**: "CV uploaded successfully" or "Error uploading file."
+
+---
+
+### Interface: Job Offer Interface
+- **Name of item**: Job Offer Interface  
+- **Description of purpose**: Allows users to create and post job offers by entering job specifications.  
+- **Source of input or destination of output**: Input provided by the user; the job offer is posted to the platform and stored in the database.  
+- **Valid range, accuracy, and/or tolerance**: Text fields for job details like title, description, requirements, and salary. Numerical fields (salary, experience) must be within logical ranges.  
+- **Units of measure**: Text for descriptions; monetary units (salary).  
+- **Timing**: Processed in real-time when the job offer is submitted.  
+- **Relationships to other inputs/outputs**: Related to the CV creation interface and job search engine.  
+- **Screen formats/organization**: Form with text fields and dropdowns for job specifications.  
+- **Window formats/organization**: Part of the main interface, accessible from the employer dashboard.  
+- **Data formats**: JSON for transmission to the backend; text for field input.  
+- **Command formats**: HTTP POST request with JSON payload.  
+- **End messages**: "Job offer created successfully" or "Error creating job offer."
+
+---
+
+### Interface: CV Compatibility Evaluation Interface
+- **Name of item**: CV Compatibility Evaluation Interface  
+- **Description of purpose**: Evaluates the compatibility of CVs with job offers and highlights the most compatible ones.  
+- **Source of input or destination of output**: Takes uploaded CVs and job specifications as input; generates a ranked list of CVs based on compatibility.  
+- **Valid range, accuracy, and/or tolerance**: Evaluation is based on matching skills, experience, and key job requirements.  
+- **Units of measure**: Percentage of compatibility.  
+- **Timing**: Occurs when CVs are compared to job offers.  
+- **Relationships to other inputs/outputs**: Related to the job offer posting interface and CV upload interface.  
+- **Screen formats/organization**: List of CVs with a percentage of compatibility, ranked from highest to lowest.  
+- **Window formats/organization**: Table or list in the employer dashboard for easy viewing.  
+- **Data formats**: JSON for the evaluation result communication.  
+- **Command formats**: N/A (runs in the background).  
+- **End messages**: "Evaluation completed" or "No compatible CVs found."
+
+---
+
+### Interface: CV Generation and Download Interface
+- **Name of item**: CV Generation and Download Interface  
+- **Description of purpose**: Allows users to generate a customized CV based on selected data and download it in an appropriate format.  
+- **Source of input or destination of output**: Input from the user; output as a generated PDF or DOCX file.  
+- **Valid range, accuracy, and/or tolerance**: The CV must contain relevant data based on the user's selection. Generated file size should be within acceptable limits (less than 2MB).  
+- **Units of measure**: File size in MB.  
+- **Timing**: Processed when the user generates the CV; download is immediate after generation.  
+- **Relationships to other inputs/outputs**: Related to the CV upload interface and data customization.  
+- **Screen formats/organization**: "Generate CV" button followed by a "Download" button.  
+- **Window formats/organization**: Located in the user profile or CV creation section.  
+- **Data formats**: PDF, DOCX for output; JSON for CV generation.  
+- **Command formats**: HTTP POST request for generation, direct download for the file.  
+- **End messages**: "CV generated successfully" or "Error generating CV."
