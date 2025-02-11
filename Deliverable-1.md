@@ -83,7 +83,7 @@ Below are key acronyms and definitions used in this document:
 ---
 ## 2. References
 
-API:
+external API:
 
 [1]: OpenAI, OpenAI developer platform, https://platform.openai.com/docs/overview
 
