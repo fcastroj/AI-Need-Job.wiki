@@ -82,6 +82,25 @@ Below are key acronyms and definitions used in this document:
 
 ---
 ## 2. References
+
+API:
+
+[1]: OpenAI, OpenAI developer platform, https://platform.openai.com/docs/overview
+
+Technologies and libraries:
+These are the technologies that we are going to use but we have not started the project yet, so some of the technologies could change
+
+- Django: https://docs.djangoproject.com/en/5.1/
+- Bootstrap: https://getbootstrap.com/docs/5.3/getting-started/introduction/
+- HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
+- CSS: https://developer.mozilla.org/en-US/docs/Web/CSS
+- JavaScript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
+Privacy Rules and Regulations:
+
+The project is committed to complying with data protection regulations, such as the GDPR, to ensure the security and privacy of user data. Personal data will be managed in accordance with applicable data protection laws in the EU and other countries.
+General Data Protection Regulation (GDPR): https://gdpr.eu/
+
 ---
 ## 3. Specific requirements
 ### 3.1 External interfaces
