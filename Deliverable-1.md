@@ -83,7 +83,7 @@ Below are key acronyms and definitions used in this document:
 ---
 ## References
 ---
-## External interfaces
+## 3.1 External interfaces
 
 ### Interface: Authentication Interface
 - **Name of item**: Authentication Interface  
