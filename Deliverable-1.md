@@ -223,3 +223,31 @@ Interface: CV Generation and Download Interface
 
 - Developers MUST have clear and accessible documentation to guide software development.
 
+---
+## 3.4 Performance Requirements
+
+- **PF-01** - The system must process and generate an optimized CV in less than **5 seconds** after the user selects the required data.
+- **PF-02** - The platform must allow users to upload CVs in compatible formats (**PDF, DOCX, TXT**) and extract relevant information in less than **3 seconds**.
+- **PF-03** - The system must support at least **100 simultaneous users** performing queries and generating CVs without performance degradation.
+- **PF-04** - The compatibility evaluation between CVs and job offers must be completed in less than **2 seconds** for **90% of requests**.
+- **PF-05** - The platform must handle the upload and analysis of up to **500 CVs per hour**, ensuring the database and processing system remain efficient under normal and high-demand conditions.
+
+---
+
+## 3.5 Logical Database Requirements
+
+- **DB-01** - Each user must be associated with multiple CVs, allowing them to manage different customized versions for various job applications.
+- **DB-02** - The relationship between CVs and job offers must be **many-to-many**, enabling a CV to match multiple job offers and a job offer to receive multiple applications.
+- **DB-03** - The system must store the **CV generation history and user modifications**, keeping a maximum of the **last 10 versions per CV**.
+- **DB-04** - CV compatibility data with job offers must be **updated in real-time** whenever a CV or job offer is modified.
+- **DB-05** - **User and CV records must be retained for a minimum of 12 months**, ensuring data retention for analysis and CV optimization improvements.
+
+---
+
+## 3.6 Design Constraints
+
+- **DC-01** - The system must be **web-responsive**, ensuring a smooth experience on both **mobile devices and desktops**.
+- **DC-02** - **Django** must be used as the **backend framework**, with a **REST API architecture** to facilitate integration with external job platforms.
+- **DC-03** - **Data processing must occur on a cloud-based infrastructure**, using secure storage to protect user privacy.
+- **DC-04** - The system must **comply with GDPR** and other privacy regulations, ensuring encryption and secure handling of personal data.
+- **DC-05** - The system design must be **modular and scalable**, allowing future expansions without compromising performance or stability.
