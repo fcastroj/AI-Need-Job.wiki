@@ -191,4 +191,16 @@ Interface: CV Generation and Download Interface
 
 - **FR13**: If multiple CVs are uploaded  then the system SHALL display a hierarchical ranking of CVs ordered from highest to lowest compatibility with the job if the ranking reflects the correct order based on compatibility.	
 
+---
+### 3.3 Usability requirements
+
+- The system SHOULD respond to user actions like uploading CVs, logging in, or generating job offers within 2-3 seconds. A fast and responsive interface is crucial for user satisfaction and preventing frustration.
+
+- Design a clean, intuitive, and user-friendly interface that makes navigation easy. Clear labels, consistent layouts, and error feedback (like file format issues or invalid credentials) will improve the user experience significantly.
+
+- The system SHOULD be able to scale to handle an increasing number of users and uploads without performance degradation. This is important to ensure the app can grow and support more employers, job seekers, and CV uploads as its user base expands.
+
+- The system SHOULD support multiple CV formats for uploading (PDF, DOCX, TXT) and exporting (PDF, DOCX) while ensuring consistent text extraction and presentation.
+
+- Developers MUST have clear and accessible documentation to guide software development.
 
