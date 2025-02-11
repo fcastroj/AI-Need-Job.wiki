@@ -3,3 +3,5 @@ It is a service for users who have to look for a new job and companies that need
 
 ### 2. Product Vision Board
 ![Screenshot 2025-01-30 103824](https://github.com/user-attachments/assets/01c51577-5168-4088-a555-897ff8cc99ed)
+
+### 3. Requirements
