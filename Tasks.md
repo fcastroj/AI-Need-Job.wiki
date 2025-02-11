@@ -30,3 +30,6 @@ It is a service for users who have to look for a new job and companies that need
 - **FR12**: If CVs are being evaluated for compatibility then the system SHALL highlight the CVs with the highest compatibility with the job position  if the system correctly highlights the most compatible CVs.	
 
 - **FR13**: If multiple CVs are uploaded  then the system SHALL display a hierarchical ranking of CVs ordered from highest to lowest compatibility with the job if the ranking reflects the correct order based on compatibility.
+
+### 4. Domain model
+![DomainModel](https://github.com/user-attachments/assets/0a645f68-fa85-465a-8f71-b5ef4c8f7af7)
