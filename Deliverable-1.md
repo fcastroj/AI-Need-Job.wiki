@@ -1,6 +1,6 @@
 # AI-Need-Job
 
-## Introduction
+## 1. Introduction
 
 ---
 
@@ -81,11 +81,12 @@ Below are key acronyms and definitions used in this document:
 - **AI-NeedJob**: "AI, I Need a Job". Our slogan.
 
 ---
-## References
+## 2. References
 ---
-## 3.1 External interfaces
+## 3. Specific requirements
+### 3.1 External interfaces
 
-### Interface: Authentication Interface
+#### Interface: Authentication Interface
 - **Name of item**: Authentication Interface  
 - **Description of purpose**: Allows users to sign up and log in to the platform using their credentials.  
 - **Source of input or destination of output**: The user provides credentials through the web interface; the system verifies these against the user database.  
@@ -101,7 +102,7 @@ Below are key acronyms and definitions used in this document:
 
 ---
 
-### Interface: CV Upload Interface
+#### Interface: CV Upload Interface
 - **Name of item**: CV Upload Interface  
 - **Description of purpose**: Allows users to upload their CV in a format that supports text extraction (PDF, TXT, DOCX).  
 - **Source of input or destination of output**: Input from the user via the web interface; the file is processed and stored on the server for text extraction.  
@@ -117,7 +118,7 @@ Below are key acronyms and definitions used in this document:
 
 ---
 
-### Interface: Job Offer Interface
+#### Interface: Job Offer Interface
 - **Name of item**: Job Offer Interface  
 - **Description of purpose**: Allows users to create and post job offers by entering job specifications.  
 - **Source of input or destination of output**: Input provided by the user; the job offer is posted to the platform and stored in the database.  
@@ -133,7 +134,7 @@ Below are key acronyms and definitions used in this document:
 
 ---
 
-### Interface: CV Compatibility Evaluation Interface
+#### Interface: CV Compatibility Evaluation Interface
 - **Name of item**: CV Compatibility Evaluation Interface  
 - **Description of purpose**: Evaluates the compatibility of CVs with job offers and highlights the most compatible ones.  
 - **Source of input or destination of output**: Takes uploaded CVs and job specifications as input; generates a ranked list of CVs based on compatibility.  
@@ -149,7 +150,7 @@ Below are key acronyms and definitions used in this document:
 
 ---
 
-### Interface: CV Generation and Download Interface
+#### Interface: CV Generation and Download Interface
 - **Name of item**: CV Generation and Download Interface  
 - **Description of purpose**: Allows users to generate a customized CV based on selected data and download it in an appropriate format.  
 - **Source of input or destination of output**: Input from the user; output as a generated PDF or DOCX file.  
