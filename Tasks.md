@@ -78,7 +78,7 @@ Imagine a world where every resume lands interviews and every hire is the perfec
 
 
 
-### High level design
+### 6. High level design
 ![image](https://github.com/user-attachments/assets/c1cf326c-f91e-4623-8d09-c0f30f402e97)
 
 ---  
