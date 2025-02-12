@@ -31,5 +31,19 @@ It is a service for users who have to look for a new job and companies that need
 
 - **FR13**: If multiple CVs are uploaded  then the system COULD display a hierarchical ranking of CVs ordered from highest to lowest compatibility with the job if the ranking reflects the correct order based on compatibility.
 
+- **FR14**: If an authenticated user generates a CV then the system SHOULD save  the generated CV, if the CV is reflected in the user's history.
+
+- **FR15**: If a CV was previously generated then the authenticated user COULD have access  to a history  where they can view that CV  if the user can open the CV from the history.
+
+- **FR16**: If a CV was previously generated then the authenticated user COULD be able to delete  that CV from the history  if the deleted CV is no longer reflected in the history.
+
+- **FR17**: If an authenticated user has previously generated CVs then the authenticated user SHOULD be able to select one of those CVs as the current/initial CV to generate a new one  if the user can select an old CV.
+
+- **FR18**: If a user wants to download a CV  then the user SHOULD be able to choose the file type they want to download  if the type of the generated file matches the selected type.
+
+- **FR19**: If a user wants to register on the platform then the user COULD be able to register using their LinkedIn account   if the system can access their information from their LinkedIn account.
+
+- **FR20**: If a user does not enter a job offer description the system MUST provide job recommendations that the user is qualified to apply for  if a list of suitable positions is generated.
+
 ### 4. Domain model
 ![DomainModel](https://github.com/user-attachments/assets/0a645f68-fa85-465a-8f71-b5ef4c8f7af7)
