@@ -76,4 +76,9 @@ We’re currently in the *designing phase*
 *Closing Hook*  
 Imagine a world where every resume lands interviews and every hire is the perfect fit. *AI Need Job* is turning that vision into reality. Let’s redefine hiring—together.  
 
+
+
+### High level design
+![image](https://github.com/user-attachments/assets/c1cf326c-f91e-4623-8d09-c0f30f402e97)
+
 ---  
