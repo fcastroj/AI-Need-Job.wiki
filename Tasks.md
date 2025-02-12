@@ -47,3 +47,33 @@ It is a service for users who have to look for a new job and companies that need
 
 ### 4. Domain model
 ![DomainModel](https://github.com/user-attachments/assets/0a645f68-fa85-465a-8f71-b5ef4c8f7af7)
+
+### 5. Initial Version Elevator Pitch  
+
+*1. Name of Project or Team*  
+*AI Need Job*  
+
+*2. Team Members*  
+Our dedicated team includes:  
+- Juan Esteban Zuluaga
+- Arturo Murgueytio  
+- Felipe Castro
+
+*3. Problem, Opportunity & Need*  
+Job seekers often struggle to tailor their resumes effectively for specific roles, leading to missed opportunities. Meanwhile, companies waste hours manually filtering unqualified candidates, risking bias and oversight. The job market needs a *smarter, faster, and fairer way to connect talent with opportunity*.  
+
+*4. Proposed Solution (Value Proposal)*  
+*AI Need Job* is an AI-powered web app that revolutionizes hiring for both job seekers and employers:  
+- *For Job Seekers*: Our AI crafts personalized, ATS-friendly resumes in seconds, highlighting skills and experiences that align with the target role.  
+- *For Companies*: The platform automates candidate screening, using AI to rank applicants based on role-specific criteria, reducing hiring time by 70% and eliminating human bias.  
+Unlike generic tools, we focus on *precision* (tailoring resumes to job descriptions) and *efficiency* (smart candidate matching), creating a seamless bridge between talent and demand.  
+
+*5. Project Status*  
+We’re currently in the *designing phase*
+- Modeling and preparing the requirements for the development.
+- Structuring the sprints and functions to work on.  
+
+*Closing Hook*  
+Imagine a world where every resume lands interviews and every hire is the perfect fit. *AI Need Job* is turning that vision into reality. Let’s redefine hiring—together.  
+
+---  
