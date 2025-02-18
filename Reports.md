@@ -1,1 +1,1 @@
-1. Weekly Meetings
+# Weekly Meetings
