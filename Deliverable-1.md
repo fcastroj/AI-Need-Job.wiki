@@ -268,3 +268,6 @@ Interface: CV Generation and Download Interface
 
 ## 4. Video
 https://youtu.be/SEu0i01628M 
+
+## 5. Project Managment
+- Weekly Meetings
