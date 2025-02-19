@@ -21,10 +21,13 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 * What did you do last week?
+- I evaluated and checked option for the final project propusal.
 
 * What will you do this week?
+- I will check the final proposal project and its goal
 
 * Is there an obstacle?
+- No yet.
 
 ## Weekly 2: 2025-02-04
 
@@ -47,10 +50,13 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 * What did you do last week?
+- I analized and gave some ideas for other requirements.
 
 * What will you do this week?
+- Check the progress on the wiki and add some more content to it.
 
 * Is there an obstacle?
+- A little bit of misunderstanding with the instructions, but nothing to difficult.
 
 ## Weekly 3: 2025-02-13
 ### Arturo Murgueytio
@@ -72,10 +78,13 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 * What did you do last week?
+- Initialize the Github Wiki and filling it with the content requested.
 
 * What will you do this week?
+- Check progress with the team and set a To-Do list for the week.
 
 * Is there an obstacle?
+- No yet, everything's going the right way.
 
 ## Weekly 4: 2025-02-18
 ### Arturo Murgueytio
@@ -97,10 +106,13 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 * What did you do last week?
+- Adding some more requirements ideas and managing the team To-Do list.
 
 * What will you do this week?
+- Check the team progress and finish the last stuff of the wiki.
 
 * Is there an obstacle?
+- No yet, just coordinating with the team the responsabilities is kind of difficult.
 
 
 
