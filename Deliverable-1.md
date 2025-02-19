@@ -271,4 +271,5 @@ https://youtu.be/SEu0i01628M
 
 ## 5. Project Managment
 ### Weekly Meetings and Retrospective
-- [Weekly 1: ](https://github.com/fcastroj/AI-Need-Job/wiki/Reports)
+- [Weekly](https://github.com/fcastroj/AI-Need-Job/wiki/Reports)
+- [Retrospectives: ](https://github.com/fcastroj/AI-Need-Job/wiki/Retrospective)
