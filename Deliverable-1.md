@@ -270,5 +270,5 @@ Interface: CV Generation and Download Interface
 https://youtu.be/SEu0i01628M 
 
 ## 5. Project Managment
-* Weekly Meetings
+### Weekly Meetings and Retrospective
 - [Weekly 1: ](https://github.com/fcastroj/AI-Need-Job/wiki/Reports)
