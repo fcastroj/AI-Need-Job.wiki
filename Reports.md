@@ -13,11 +13,13 @@ Is there an obstacle?
 - Not yet, however it was difficult to find project ideas and now I don't know if I'm doing it right with the requirements.
 
 ### Juan Esteban Zuluaga
-* What did you do last week?
+What did you do last week?
 - We brainstormed ideas for a possible project
-* What will you do this week?
+
+What will you do this week?
 - Solidify ideas and reach an agreement in the work team
-* Is there an obstacle?
+
+Is there an obstacle?
 - No, for the moment everything is going well
 
 ### Felipe Castro Jaimes
@@ -45,8 +47,10 @@ Is there an obstacle?
 ### Juan Esteban Zuluaga
 What did you do last week?
 - We idealize which projects we would present to the teacher
+
 What will you do this week?
 - Plan the project based on the teacher's recommendations
+
 Is there an obstacle?
 - Understand how AI can be implemented in the proposed project
 
@@ -74,8 +78,10 @@ Is there an obstacle?
 ### Juan Esteban Zuluaga
 What did you do last week?
 - Implement the project based on the teacher's tips
+
 What will you do this week?
 - Start my corresponding points of the Deliverable
+
 Is there an obstacle?
 - Take into account the opinion of my team to know what we require and what we do not in the Deliverable
 
@@ -103,8 +109,10 @@ Is there an obstacle?
 ### Juan Esteban Zuluaga
 What did you do last week?
 - Do points 3,4 to 3,5 of the Deliverable
+
 What will you do this week?
 - I will upload the updates to GitHub and implement the main page
+
 Is there an obstacle?
 - No, during this week
 
