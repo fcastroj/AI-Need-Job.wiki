@@ -184,45 +184,59 @@ Interface: CV Generation and Download Interface
 - **End messages**: "CV generated successfully" or "Error generating CV."
 ---
 ### 3.2 Functions
-- **FR1**: If a user wants to authenticate their account (sign up and log in) then the system SHOULD allow the user to sign up or log in using their credentials  if the user can successfully sign up or log in.		
-	
-- **FR2**: If a user wants to upload their current CV then the system MUST allow the user to upload their CV in a format that enables text extraction (PDF, txt, etc.)  if the system can extract the text correctly.	
-	
-- **FR3**: If a user wants to upload an image for their CV then the system COULD allow the user to upload an image to be added to the CV  if the image is added to the CV correctly.	
-	
-- **FR4**: If a user wants to input job-specific details then the system MUST allow the user to enter job specifications  they want to apply for  if the job specifications are saved correctly.	
-	
-- **FR5**: If a user has entered a desired position then the system MUST identify useful data for the position and omit irrelevant information if the correct data is selected and irrelevant data is omitted.	
-	
-- **FR6**: If the user has selected specific data then the system MUST generate a CV based on the selected data  if the generated CV reflects the selected data.
-	
-- **FR7**: If the user wants to download the generated CV then the system  COULD allow the user to download the CV in an appropriate format  if the user can successfully download the CV.	
-		
-- **FR8**: If a user wants to post a job offer then the system MUST allow the user to input job specifications they want to offer  if the job offer is created successfully.	
+GFR: General Functional Requirements  
+JFR: Jobseeker Functional Requirements
+CFR: Company Functional Requirements
 
-- **FR9**: If a user wants to post a job offer then the system MUST generate  a job offer based on the given specifications  if the generated job offer reflects the specifications entered by the user.	
+####  Sprint 1
 
-- **FR10**: If a user wants to upload multiple CVs then the system SHOULD allow the user to upload more than one CV   if the user can successfully upload multiple CVs.	
+- **GFR2**: If a user wants to upload their current CV then the system MUST allow the user to upload their CV in a format that enables text extraction (PDF, txt, etc.)  if the system can extract the text correctly.	
 
-- **FR11**: If the system evaluates CVs for a job position then the system MUST discard CVs that do not meet the fundamental requirements of the job  if the system discards incompatible CVs correctly.	
+- **JFR4**: If a user wants to input job-specific details then the system MUST allow the user to enter job specifications  they want to apply for  if the job specifications are saved correctly.	
+	
+- **JFR7**: If the user wants to download the generated CV then the system  COULD allow the user to download the CV in an appropriate format  if the user can successfully download the CV.	
 
-- **FR12**: If CVs are being evaluated for compatibility then the system MUST highlight the CVs with the highest compatibility with the job position  if the system correctly highlights the most compatible CVs.	
+- **JFR18**: If a user wants to download a CV  then the user SHOULD be able to choose the file type they want to download  if the type of the generated file matches the selected type.
+
+- **CFR8**: If a user wants to post a job offer then the system MUST allow the user to input job specifications they want to offer  if the job offer is created successfully.
+
+
+#### Sprint 2
+
+- **JFR5**: If a user has entered a desired position then the system MUST identify useful data for the position and omit irrelevant information if the correct data is selected and irrelevant data is omitted.	
+	
+- **JFR6**: If the user has selected specific data then the system MUST generate a CV based on the selected data  if the generated CV reflects the selected data.
+
+- **CFR9**: If a user wants to post a job offer then the system MUST generate  a job offer based on the given specifications  if the generated job offer reflects the specifications entered by the user.	
+
+- **CFR11**: If the system evaluates CVs for a job position then the system MUST discard CVs that do not meet the fundamental requirements of the job  if the system discards incompatible CVs correctly.	
+
+- **CFR12**: If CVs are being evaluated for compatibility then the system MUST highlight the CVs with the highest compatibility with the job position  if the system correctly highlights the most compatible CVs.
+
+- **JR20**: If a user does not enter a job offer description the system MUST provide job recommendations that the user is qualified to apply for  if a list of suitable positions is generated.	
+
+### Sprint 3
+
+- **GFR1**: If a user wants to authenticate their account (sign up and log in) then the system SHOULD allow the user to sign up or log in using their credentials  if the user can successfully sign up or log in.		
+	
+- **JFR3**: If a user wants to upload an image for their CV then the system COULD allow the user to upload an image to be added to the CV  if the image is added to the CV correctly.	
+
+- **CFR10**: If a user wants to upload multiple CVs then the system SHOULD allow the user to upload more than one CV   if the user can successfully upload multiple CVs.	
+
+- **GFR14**: If an authenticated user generates a CV or job offer then the system SHOULD save the generated CVor job offer, if the CV or job offer is reflected in the user's history.
+
+- **GFR15**: If a CV or job offer was previously generated then the authenticated user COULD have access to a history  where they can view that CV or job offer if the user can open the CV or job offer from the history.
+
+### Undefined 
 
 - **FR13**: If multiple CVs are uploaded  then the system COULD display a hierarchical ranking of CVs ordered from highest to lowest compatibility with the job if the ranking reflects the correct order based on compatibility.
 
-- **FR14**: If an authenticated user generates a CV then the system SHOULD save  the generated CV, if the CV is reflected in the user's history.
+- **JFR16**: If a CV was previously generated then the authenticated user COULD be able to delete  that CV from the history  if the deleted CV is no longer reflected in the history.
 
-- **FR15**: If a CV was previously generated then the authenticated user COULD have access  to a history  where they can view that CV  if the user can open the CV from the history.
+- **JFR17**: If an authenticated user has previously generated CVs then the authenticated user SHOULD be able to select one of those CVs as the current/initial CV to generate a new one  if the user can select an old CV.
 
-- **FR16**: If a CV was previously generated then the authenticated user COULD be able to delete  that CV from the history  if the deleted CV is no longer reflected in the history.
+- **GFR19**: If a user wants to register on the platform then the user COULD be able to register using their LinkedIn account   if the system can access their information from their LinkedIn account.
 
-- **FR17**: If an authenticated user has previously generated CVs then the authenticated user SHOULD be able to select one of those CVs as the current/initial CV to generate a new one  if the user can select an old CV.
-
-- **FR18**: If a user wants to download a CV  then the user SHOULD be able to choose the file type they want to download  if the type of the generated file matches the selected type.
-
-- **FR19**: If a user wants to register on the platform then the user COULD be able to register using their LinkedIn account   if the system can access their information from their LinkedIn account.
-
-- **FR20**: If a user does not enter a job offer description the system MUST provide job recommendations that the user is qualified to apply for  if a list of suitable positions is generated.
 
 ---
 ### 3.3 Usability requirements
