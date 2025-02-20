@@ -229,7 +229,7 @@ CFR: Company Functional Requirements
 
 ### Undefined 
 
-- **FR13**: If multiple CVs are uploaded  then the system COULD display a hierarchical ranking of CVs ordered from highest to lowest compatibility with the job if the ranking reflects the correct order based on compatibility.
+- **CFR13**: If multiple CVs are uploaded  then the system COULD display a hierarchical ranking of CVs ordered from highest to lowest compatibility with the job if the ranking reflects the correct order based on compatibility.
 
 - **JFR16**: If a CV was previously generated then the authenticated user COULD be able to delete  that CV from the history  if the deleted CV is no longer reflected in the history.
 
