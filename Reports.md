@@ -126,7 +126,7 @@ What will you do this week?
 Is there an obstacle?
 - No yet, just coordinating with the team the responsabilities is kind of difficult.
 
-## Weekly 4: 2025-02-25
+## Weekly 5: 2025-02-25
 ### Arturo Murgueytio
 What did you do last week?
 - I corrected some mistakes in the wiki related with the requirements
@@ -139,13 +139,14 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- We reassigned the requirements on the wiki
 
 What will you do this week?
-- 
+- We will continue to create the page according to my assignments
 
 Is there an obstacle?
-- 
+- Not at the moment
+
 ### Felipe Castro Jaimes
 What did you do last week?
 - 
