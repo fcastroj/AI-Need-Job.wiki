@@ -126,5 +126,34 @@ What will you do this week?
 Is there an obstacle?
 - No yet, just coordinating with the team the responsabilities is kind of difficult.
 
+## Weekly 4: 2025-02-25
+### Arturo Murgueytio
+What did you do last week?
+- I corrected some mistakes in the wiki related with the requirements
+
+What will you do this week?
+- I will work in the requirements that I have assigned
+
+Is there an obstacle?
+- no yet.
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+### Felipe Castro Jaimes
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
 
 
