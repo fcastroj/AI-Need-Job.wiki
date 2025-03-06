@@ -135,7 +135,7 @@ What will you do this week?
 - I will work in the requirements that I have assigned
 
 Is there an obstacle?
-- no yet.
+- Not yet.
 
 ### Juan Esteban Zuluaga
 What did you do last week?
@@ -156,5 +156,35 @@ What will you do this week?
 
 Is there an obstacle?
 - 
+## Weekly 6: 2025-03-04
+### Arturo Murgueytio
+What did you do last week?
+- I developed the 1st requirement related to the 1st sprint
 
+What will you do this week?
+- I will work in create and organize the home page 
+- I will review and look for what I can advance from deliverable 2
+
+Is there an obstacle?
+- Not yet.
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- We reassigned the requirements on the wiki
+
+What will you do this week?
+- We will continue to create the page according to my assignments
+
+Is there an obstacle?
+- Not at the moment
+
+### Felipe Castro Jaimes
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
 
