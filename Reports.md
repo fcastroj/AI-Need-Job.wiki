@@ -180,11 +180,11 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 What did you do last week?
-- 
+- Working on the development of the JFR4 requirement of the first sprint
 
 What will you do this week?
-- 
+- Working on the development of the JFR7 requirement of the first sprint 
 
 Is there an obstacle?
-- 
+- The final purpose of one of the requirements but not a big deal
 
