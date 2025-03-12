@@ -149,13 +149,14 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 What did you do last week?
-- 
+- Check the team progress and finish the last stuff of the wiki.
 
 What will you do this week?
-- 
+- Working on the development of the JFR4 requirement of the first sprint
 
 Is there an obstacle?
-- 
+- Nothing yet. 
+
 ## Weekly 6: 2025-03-04
 ### Arturo Murgueytio
 What did you do last week?
