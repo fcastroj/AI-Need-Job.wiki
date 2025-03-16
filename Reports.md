@@ -189,3 +189,65 @@ What will you do this week?
 Is there an obstacle?
 - The final purpose of one of the requirements but not a big deal
 
+## Weekly 7: 2025-03-11
+### Arturo Murgueytio
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Felipe Castro Jaimes
+What did you do last week?
+- Working on the development of the JFR7 requirement of the first sprint
+
+What will you do this week?
+- Working on some downloading bugs of on the program
+
+Is there an obstacle?
+- Nothing, just debuging
+
+## Weekly 8: 2025-03-16
+### Arturo Murgueytio
+What did you do last week?
+-  
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Felipe Castro Jaimes
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
