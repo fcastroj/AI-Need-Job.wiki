@@ -10,8 +10,10 @@
 ## 2. Mockups
 
 ## 3. Repository
-### 3.1. [Requirements File (requirements.txt)](https://github.com/fcastroj/AI-Need-Job/blob/main/requirements.txt)
-### 3.2. [Readme File (README.md)](https://github.com/fcastroj/AI-Need-Job/blob/main/README.md)
+### 3.1. Program Requirements File 
+- [Requirements File (requirements.txt)](https://github.com/fcastroj/AI-Need-Job/blob/main/requirements.txt)
+### 3.2. Readme File Created
+- [Readme File (README.md)](https://github.com/fcastroj/AI-Need-Job/blob/main/README.md)
 
 ## 4. Video
 
