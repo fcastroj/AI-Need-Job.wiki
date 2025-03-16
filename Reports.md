@@ -244,10 +244,10 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 What did you do last week?
-- 
+- Working on some downloading bugs of the program
 
 What will you do this week?
-- 
+- Working on the deliverable 2 and some fixes
 
 Is there an obstacle?
-- 
+- Nothing yet.
