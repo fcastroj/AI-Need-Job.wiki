@@ -9,7 +9,7 @@
 <img src="https://github.com/user-attachments/assets/4c4e7eda-43f9-44b1-9dc3-eb8a34edced0" width="800">
 
 ### 1.3. Data Model
-<img src="https://github.com/user-attachments/assets/bf52cdcc-8e61-4146-83ac-0497d26e3ced" width="800">
+<img src="https://github.com/user-attachments/assets/fa24cfe9-4747-40dc-b8dc-0f32ec678d74" width="800">
 
 ## 2. Mockups
 <img src="https://github.com/user-attachments/assets/a7dc3f9a-88b1-44fa-a853-16e0a451a3cf" width="800">
