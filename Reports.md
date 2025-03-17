@@ -203,13 +203,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- Progress in the requirements I had in my position
 
 What will you do this week?
-- 
+- Finalize the requirements and we outline the functions for the next delivery
 
 Is there an obstacle?
-- 
+- So far so good
 
 ### Felipe Castro Jaimes
 What did you do last week?
@@ -234,13 +234,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- We are making progress in the delivery of the 2nd deliverable
 
 What will you do this week?
-- 
+- We finalize the deliverable
 
 Is there an obstacle?
-- 
+- Not yet
 
 ### Felipe Castro Jaimes
 What did you do last week?
