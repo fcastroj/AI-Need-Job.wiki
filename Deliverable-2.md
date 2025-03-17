@@ -2,10 +2,14 @@
 
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
+<img src="https://github.com/user-attachments/assets/6c81bafa-3203-40bf-8fa3-67c07697b3a8" width="800">
+
 
 ### 1.2. Component Diagram
+<img src="https://github.com/user-attachments/assets/4c4e7eda-43f9-44b1-9dc3-eb8a34edced0" width="800">
 
 ### 1.3. Data Model
+<img src="https://github.com/user-attachments/assets/bf52cdcc-8e61-4146-83ac-0497d26e3ced" width="800">
 
 ## 2. Mockups
 
