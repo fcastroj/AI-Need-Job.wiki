@@ -192,14 +192,13 @@ Is there an obstacle?
 ## Weekly 7: 2025-03-11
 ### Arturo Murgueytio
 What did you do last week?
-- 
+- I made the home page of the project
 
 What will you do this week?
-- 
-- 
+- i will in charge of do the components model of the project
 
 Is there an obstacle?
-- 
+- no
 
 ### Juan Esteban Zuluaga
 What did you do last week?
@@ -224,13 +223,13 @@ Is there an obstacle?
 ## Weekly 8: 2025-03-16
 ### Arturo Murgueytio
 What did you do last week?
--  
+-  I and my teammates did every model to the deliverable
 
 What will you do this week?
-- 
+- I will do mockups for any page of the project
 
 Is there an obstacle?
-- 
+- No
 
 ### Juan Esteban Zuluaga
 What did you do last week?
