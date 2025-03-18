@@ -35,6 +35,7 @@
 - [Readme File (README.md)](https://github.com/fcastroj/AI-Need-Job/blob/main/README.md)
 
 ## 4. Video
+https://youtu.be/Zl1TIt2hFeE
 
 ## 5. Project Management
 ### Weekly Meetings and Retrospective
