@@ -8,7 +8,7 @@ What should we start doing (process improvements)?
 What should we stop doing (process problems and bottlenecks)?
 - Working isolated and on some tasks not giving/asking help.
 
-## Retrospective 2: 19-02-2025
+## Retrospective 2: 19-03-2025
 What should we keep doing (best practices)?
 - Distribute every tasks that are on progress equally and helping if there's blockers.
 
