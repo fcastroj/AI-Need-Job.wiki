@@ -1,4 +1,4 @@
-## Retrospective 1: 2025-02-19
+## Retrospective 1: 19-02-2025
 What should we keep doing (best practices)?
 - Keep distributing equally every things to do in every weekly meeting.
 
@@ -8,7 +8,7 @@ What should we start doing (process improvements)?
 What should we stop doing (process problems and bottlenecks)?
 - Working isolated and on some tasks not giving/asking help.
 
-## Retrospective 2: 2025-03-19
+## Retrospective 2: 19-02-2025
 What should we keep doing (best practices)?
 - Distribute every tasks that are on progress equally and helping if there's blockers.
 
