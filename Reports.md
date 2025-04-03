@@ -220,7 +220,7 @@ What will you do this week?
 Is there an obstacle?
 - Nothing, just debuging
 
-## Weekly 8: 2025-03-16
+## Weekly 8: 2025-03-18
 ### Arturo Murgueytio
 What did you do last week?
 -  I and my teammates did every model to the deliverable
@@ -250,3 +250,34 @@ What will you do this week?
 
 Is there an obstacle?
 - Nothing yet.
+
+## Weekly 9: 2025-03-25
+### Arturo Murgueytio
+What did you do last week?
+-  
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- We begin development of a new sprint.
+
+What will you do this week?
+- We consider the changes that need to be made to meet the teacher's requirements.
+
+Is there an obstacle?
+- We look for a new approach to connecting the apps.
+
+### Felipe Castro Jaimes
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
