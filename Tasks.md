@@ -81,10 +81,7 @@ Imagine a world where every resume lands interviews and every hire is the perfec
 ### 6. High level design
 ![image](https://github.com/user-attachments/assets/c1cf326c-f91e-4623-8d09-c0f30f402e97)
 
----  
-
-
-*13. Usability Table – AI Need Job*
+### 13. Usability Table – AI Need Job
 
 | #  | Usability Heuristic                                     | Key Idea                     | What Does It Mean?                                                                                                                      | Example in the Project                                                                                      |
 |----|----------------------------------------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
