@@ -80,6 +80,24 @@ Imagine a world where every resume lands interviews and every hire is the perfec
 
 ### 6. High level design
 ![image](https://github.com/user-attachments/assets/c1cf326c-f91e-4623-8d09-c0f30f402e97)
+### 7. Logo
+<img src="https://github.com/user-attachments/assets/9892ee7e-b05e-4d0b-a767-b236d142b941" width= "400">
+
+### 8. Slogan
+From vacancy to ideal talent. Apply smarter. Apply better.
+
+### 9. Mision
+Helping people to highlight their professional potential and companies to find the talent they need, using artificial intelligence to transform the job search and recruitment experience.
+
+### 10. Vision
+Revolutionize the way people access job opportunities and how companies discover the best talent, through ethical and efficient artificial intelligence.
+
+
+### 11. Color Palette 
+<img src="https://github.com/user-attachments/assets/1bac68bf-9ecf-4ed4-b501-373c0b26614b" width= "800">
+
+### 12. Typography
+Comic-sans
 
 ### 13. Usability Table – AI Need Job
 
