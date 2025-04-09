@@ -84,7 +84,7 @@ Imagine a world where every resume lands interviews and every hire is the perfec
 ---  
 
 
-## Usability Table – AI Need Job
+*13. Usability Table – AI Need Job*
 
 | #  | Usability Heuristic                                     | Key Idea                     | What Does It Mean?                                                                                                                      | Example in the Project                                                                                      |
 |----|----------------------------------------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
