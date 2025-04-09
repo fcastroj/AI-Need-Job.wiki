@@ -97,7 +97,7 @@ Revolutionize the way people access job opportunities and how companies discover
 <img src="https://github.com/user-attachments/assets/1bac68bf-9ecf-4ed4-b501-373c0b26614b" width= "800">
 
 ### 12. Typography
-Comic-sans
+Arial :|
 
 ### 13. Usability Table – AI Need Job
 
