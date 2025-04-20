@@ -1,1 +1,27 @@
--
+# AI-Need-Job
+
+## 1. Architecture & Data
+### 1.1. Deployment Diagram
+<img src="https://github.com/user-attachments/assets/6c81bafa-3203-40bf-8fa3-67c07697b3a8" width="800">
+
+
+### 1.2. Component Diagram
+<img src="https://github.com/user-attachments/assets/4c4e7eda-43f9-44b1-9dc3-eb8a34edced0" width="800">
+
+### 1.3. Data Model
+
+## 2. Corporate Image
+### 2.1 Logo
+<img src="https://github.com/user-attachments/assets/9892ee7e-b05e-4d0b-a767-b236d142b941" width= "400">
+
+### 2.2 Slogan
+"From vacancy to ideal talent. Apply smarter. Apply better."
+
+### 2.3. Mision
+Helping people to highlight their professional potential and companies to find the talent they need, using artificial intelligence to transform the job search and recruitment experience.
+
+### 2.4. Vision
+Revolutionize the way people access job opportunities and how companies discover the best talent, through ethical and efficient artificial intelligence.
+
+### 2.5. Color Palette 
+<img src="https://github.com/user-attachments/assets/1bac68bf-9ecf-4ed4-b501-373c0b26614b" width= "800">
