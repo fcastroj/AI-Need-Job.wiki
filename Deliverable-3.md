@@ -26,4 +26,4 @@ Revolutionize the way people access job opportunities and how companies discover
 ### 2.5. Color Palette 
 <img src="https://github.com/user-attachments/assets/1bac68bf-9ecf-4ed4-b501-373c0b26614b" width= "800">
 
-### 2.6 Branch Identity Implemented
+### 2.6 Brand Identity Implemented
