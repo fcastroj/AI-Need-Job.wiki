@@ -254,13 +254,13 @@ Is there an obstacle?
 ## Weekly 9: 2025-03-25
 ### Arturo Murgueytio
 What did you do last week?
--  
+-  I made the mockups for the page
 
 What will you do this week?
-- 
+- I will work on the new features for the page
 
 Is there an obstacle?
-- 
+- No
 
 ### Juan Esteban Zuluaga
 What did you do last week?
@@ -271,6 +271,100 @@ What will you do this week?
 
 Is there an obstacle?
 - We look for a new approach to connecting the apps.
+
+### Felipe Castro Jaimes
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+## Weekly 10: 2025-04-02
+### Arturo Murgueytio
+What did you do last week?
+-  I made the login and signup
+
+What will you do this week?
+- We will think in possible ways to connect both "apps"
+
+Is there an obstacle?
+- No
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+-
+
+### Felipe Castro Jaimes
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+## Weekly 11: 2025-04-09
+### Arturo Murgueytio
+What did you do last week?
+-  we found a solution to connect both "apps"
+
+What will you do this week?
+- I will work on the new data model
+
+Is there an obstacle?
+- no
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+-
+
+### Felipe Castro Jaimes
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+
+## Weekly 12: 2025-04-22
+### Arturo Murgueytio
+What did you do last week?
+-  
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+-
 
 ### Felipe Castro Jaimes
 What did you do last week?
