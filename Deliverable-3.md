@@ -9,6 +9,8 @@
 <img src="https://github.com/user-attachments/assets/4c4e7eda-43f9-44b1-9dc3-eb8a34edced0" width="800">
 
 ### 1.3. Data Model
+<img src="https://github.com/user-attachments/assets/948ad8f4-166e-47a4-97eb-d8a241bab3be" width= "400">
+
 
 ## 2. Corporate Image
 ### 2.1 Logo
