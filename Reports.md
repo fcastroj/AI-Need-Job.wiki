@@ -295,13 +295,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- Work in the history system
 
 What will you do this week?
-- 
+- Fix some issues regarding history 
 
 Is there an obstacle?
-- 
+- I should investigate a little further. 
 
 ### Felipe Castro Jaimes
 What did you do last week?
@@ -326,13 +326,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- Troubleshooting history issues 
 
 What will you do this week?
-- 
+- Correct errors and problems
 
 Is there an obstacle?
--
+- No
 
 ### Felipe Castro Jaimes
 What did you do last week?
@@ -358,13 +358,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- Work on the multiple CV upload system
 
 What will you do this week?
-- 
+- Investigate constant problems in this 
 
 Is there an obstacle?
--
+- Yes, find out what prevents the desired solution
 
 ### Felipe Castro Jaimes
 What did you do last week?
