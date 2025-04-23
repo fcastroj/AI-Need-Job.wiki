@@ -30,6 +30,8 @@ Revolutionize the way people access job opportunities and how companies discover
 <img src="https://github.com/user-attachments/assets/1bac68bf-9ecf-4ed4-b501-373c0b26614b" width= "800">
 
 ### 2.6 Brand Identity Implemented
+<img src="https://github.com/user-attachments/assets/a57b53b1-32c5-4313-ada2-8d5b881772dd" width= "800">
+
 
 ## 3. Repository
 ### 3.1. Program Requirements File 
