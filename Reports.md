@@ -274,13 +274,13 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 What did you do last week?
-- 
+- Working on some downloading bugs of the program
 
 What will you do this week?
-- 
+- Justo learning some OCR for reading images
 
 Is there an obstacle?
-- 
+- No knowledge about OCR for reading images at all
 
 ## Weekly 10: 2025-04-02
 ### Arturo Murgueytio
@@ -301,17 +301,17 @@ What will you do this week?
 - 
 
 Is there an obstacle?
--
+- 
 
 ### Felipe Castro Jaimes
 What did you do last week?
-- 
+- Investigating about OCR's
 
 What will you do this week?
-- 
+- Try to progress on the assigned sprint requirement
 
 Is there an obstacle?
-- 
+- Kind of disconnection with the team
 
 ## Weekly 11: 2025-04-09
 ### Arturo Murgueytio
@@ -336,13 +336,13 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 What did you do last week?
-- 
+- Progressing of the requirement of images
 
 What will you do this week?
-- 
+- Try to focus on the upload, not the reading at all.
 
 Is there an obstacle?
-- 
+- Found a solution for reading, but it's kind of unknown
 
 
 ## Weekly 12: 2025-04-22
@@ -368,10 +368,10 @@ Is there an obstacle?
 
 ### Felipe Castro Jaimes
 What did you do last week?
-- 
+- Finishing the upload of a image for the cv's.
 
 What will you do this week?
-- 
+- Finishing the requirement assigned and getting the delivarable 3 ready.
 
 Is there an obstacle?
-- 
+- Not good communication with the team, also we left it all for the last.
