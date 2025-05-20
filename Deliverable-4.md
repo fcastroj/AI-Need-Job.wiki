@@ -23,6 +23,12 @@
 | JFR16                 | Delete CV from History           | Yes                    | Sprint 4 |
 | JFR17                 | Improve CV from History          | No                     | Sprint - |
 | GFR19                 | LinkedIn Integration             | No                     | Sprint - |
+| JFR21                 | Improve Resume based on Vacancy  | Yes                    | Sprint 4 |
+| CRF22                 | Open or Close a Vacancy          | Yes                    | Sprint 4 |
+| JFR23                 | Select saved vacancy to improveCV| Yes                    | Sprint 4 |
+| CFR24                 | Contact Applicant                | No                     | Sprint - |
+| CFR25                 | Reject Applicant                 | Yes                    | Sprint 4 |
+| CFR27                 | Apply Vacancy from History       | Yes                    | Sprint 4 |
 
 
 
