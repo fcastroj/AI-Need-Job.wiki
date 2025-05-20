@@ -3,9 +3,29 @@
 ## 1. Project requirements
 | Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|-------------------------|------------------------|--------|
-| REQ-001               | User can log in         | Yes                    | Sprint 1 |
-| REQ-002               | User can register       | No                     | Sprint 2 |
-| REQ-003               | Admin dashboard         | Yes                    | Sprint 1 |
+| GFR2                  | CV Upload with Text Extraction   | Yes                    | Sprint 1 |
+| JFR4                  | Job Specific Details Input       | Yes                    | Sprint 1 |
+| JFR7                  | CV Download                      | Yes                    | Sprint 1 |
+| JFR18                 | Select output document type      | Yes                    | Sprint 1 |
+| CFR8                  | Job Offer Input                  | Yes                    | Sprint 1 |
+| JFR5                  | Data Selection fo Job Position   | Yes                    | Sprint 4 |
+| JFR6                  | CV generation from selected Data | Yes                    | Sprint 4 |
+| CFR9                  | Job Offer Generation             | No                     | Sprint - |
+| CFR11                 | Incompatible CV discard          | Yes                    | Sprint 2 |
+| CFR12                 | CV compatibility Highlight       | Yes                    | Sprint 2 |
+| JR20                  | Job Recommendations              | No                     | Sprint - |
+| GFR1                  | User Autentication (Login)       | Yes                    | Sprint 2 |
+| JFR3                  | Image Upload for CV              | Yes                    | Sprint 3 |
+| CFR10                 | Multiple CV Upload               | Yes                    | Sprint 4 |
+| GFR14                 | Save CV in History               | Yes                    | Sprint 3 |
+| GFR15                 | View CV in History               | Yes                    | Sprint 3 |
+| CFR13                 | CV Compatibility Ranking         | Yes                    | Sprint 3 |
+| JFR16                 | Delete CV from History           | Yes                    | Sprint 4 |
+| JFR17                 | Improve CV from History          | No                     | Sprint - |
+| GFR19                 | LinkedIn Integration             | No                     | Sprint - |
+
+
+
 
 ## 2. System Design
 ### 2.1 Deployment View
