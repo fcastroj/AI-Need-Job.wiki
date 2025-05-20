@@ -44,9 +44,9 @@
 <img src="https://github.com/user-attachments/assets/d780c7cc-6f51-423c-b50d-0479fc4c5820" width= "800">
 
 ## 3. Usability analysis
-| Comment/Observation | Possible improvement action | Improvement implementation (Yes / No) | 
+| Comment/Observation | Possible improvement action | Improvement Implementation (Yes/No) | 
 |------------------------|-------------------------|------------------------|
-|                |          |                    | 
+| Two buttons (improve/download CV) that work similar and can be unified for easir understanding | Unify buttons purpose and functionability |                  Yes | 
 |                |          |                      | 
 |                |         |                    | 
 
