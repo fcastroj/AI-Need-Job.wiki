@@ -375,3 +375,128 @@ What will you do this week?
 
 Is there an obstacle?
 - Not good communication with the team, also we left it all for the last.
+
+## Weekly 13: 2025-04-29
+### Arturo Murgueytio
+What did you do last week?
+-  
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Felipe Castro Jaimes
+What did you do last week?
+- Finishing the requirement assigned and getting the delivarable 3 ready.
+
+What will you do this week?
+- Programming and searching solutions already implemented for completing my requirements (Data Selection & Prompt)
+
+Is there an obstacle?
+- Not continuos communication with the team, and some doubts with my implementation idea.
+
+## Weekly 14: 2025-05-06
+### Arturo Murgueytio
+What did you do last week?
+-  
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Felipe Castro Jaimes
+What did you do last week?
+- Programming and searching solutions already implemented for completing my requirements (Data Selection & Prompt)
+
+What will you do this week?
+- Implementation of the solutions I've find for the requirements that I need to complete, starting by JFR5 & JFR6
+
+Is there an obstacle?
+- Not yet.
+
+## Weekly 15: 2025-05-13
+### Arturo Murgueytio
+What did you do last week?
+-  
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Felipe Castro Jaimes
+What did you do last week?
+- Implementation of the solutions I've find for the requirements that I need to complete, starting by JFR5 & JFR6
+
+What will you do this week?
+- Solving some bugs and blockers I have with the implementation I'm doing
+
+Is there an obstacle?
+- Haven't decided which solution to take based on the needed, and also perfectioning the prompt.
+
+## Weekly 16: 2025-05-20
+### Arturo Murgueytio
+What did you do last week?
+-  
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Juan Esteban Zuluaga
+What did you do last week?
+- 
+
+What will you do this week?
+- 
+
+Is there an obstacle?
+- 
+
+### Felipe Castro Jaimes
+What did you do last week?
+- Solving some bugs and blockers I have with the implementation I'm doing
+
+What will you do this week?
+- Finishing the requirement left (CFR25) and also finishing the Deliverable 4 on the wiki
+
+Is there an obstacle?
+- Not at all. Just waiting for the updates and state of my partners with their progress.
+
