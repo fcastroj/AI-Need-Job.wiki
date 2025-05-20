@@ -9,12 +9,13 @@
 
 ## 2. System Design
 ### 2.1 Deployment View
-
+<img src="https://github.com/user-attachments/assets/6c81bafa-3203-40bf-8fa3-67c07697b3a8" width="800">
 
 ### 2.2 Implementation View
-
+<img src="https://github.com/user-attachments/assets/4c4e7eda-43f9-44b1-9dc3-eb8a34edced0" width="800">
 
 ### 2.3. Data Model
+<img src="https://github.com/user-attachments/assets/d780c7cc-6f51-423c-b50d-0479fc4c5820" width= "800">
 
 ## 3. Usability analysis
 | Comment/Observation | Possible improvement action | Improvement implementation (Yes / No) | 
