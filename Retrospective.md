@@ -17,3 +17,15 @@ What should we start doing (process improvements)?
 
 What should we stop doing (process problems and bottlenecks)?
 - Stop working in an uncoordinated way.
+
+## Retrospective 3: 23-04-2025
+What should we keep doing (best practices)?
+- Helping each other with the knowledge needed for each blocker and keeping order ir Git/Github.
+
+What should we start doing (process improvements)?
+- Making sure that the presentation is good and the working program is up before.
+
+What should we stop doing (process problems and bottlenecks)?
+- Ignoring and forgetting some weeklies and not delivering on time the requirements.
+
+## Retrospective 4: 21-05-2025
