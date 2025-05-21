@@ -51,7 +51,6 @@
 | Have a preview of the generated CV  | It makes it more reliable | No | 
 | View application statuses separately | It makes it more readable and more manageable | No |
 | View the current status of applications as jobseeker | Improve the usability | Yes |
-| Being able to edit an already uploaded CV | Avoid repeating steps | No |
 
 ## 4. Repository
 ### 4.1. Program Requirements File 
