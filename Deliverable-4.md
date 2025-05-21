@@ -46,11 +46,11 @@
 ## 3. Usability analysis
 | Comment/Observation | Possible improvement action | Improvement Implementation (Yes/No) | 
 |------------------------|-------------------------|------------------------|
-| Two buttons (improve/download CV) that work similar and can be unified for easir understanding | Unify buttons purpose and functionability |                  Yes | 
-|                |          |                      | 
-|                |         |                    | 
-
-
+| Two buttons (improve/download CV) that work similar and can be unified for easier understanding | Unify buttons purpose and functionality |                  Yes | 
+| Being able to select a CV to improve from the history | It makes it more comfortable upgrade an uploaded cv | No                      | 
+| Have a preview of the generated CV  | It makes it more reliable | No | 
+| View application statuses separately | It makes it more readable and more manageable | No |
+| View the current status of applications as jobseeker | Improve the usability | Yes |
 
 ## 4. Repository
 ### 4.1. Program Requirements File 
