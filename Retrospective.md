@@ -29,3 +29,11 @@ What should we stop doing (process problems and bottlenecks)?
 - Ignoring and forgetting some weeklies and not delivering on time the requirements.
 
 ## Retrospective 4: 21-05-2025
+What should we keep doing (best practices)?
+- Helping each other with the knowledge needed for each blocker and keeping order ir Git/Github and also having good worktime practices.
+
+What should we start doing (process improvements)?
+- For the upcoming proyects trying to have a good communication while working on the requirements and modifications.
+
+What should we stop doing (process problems and bottlenecks)?
+- Ignoring and forgetting some weeklies. But also leaving the commits and upgrades for the end.
