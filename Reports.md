@@ -390,13 +390,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- Clarify doubts with my colleagues about some points
 
 What will you do this week?
-- 
+- Fix GFR10 and some issues
 
 Is there an obstacle?
-- 
+- No
 
 ### Felipe Castro Jaimes
 What did you do last week?
@@ -421,13 +421,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- I corrected a requirement and started the remaining ones
 
 What will you do this week?
-- 
+- Work on the following requirements
 
 Is there an obstacle?
-- 
+- No
 
 ### Felipe Castro Jaimes
 What did you do last week?
@@ -452,13 +452,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- I made progress on necessary implementations.
 
 What will you do this week?
-- 
+- Fixed some bugs.
 
 Is there an obstacle?
-- 
+- No
 
 ### Felipe Castro Jaimes
 What did you do last week?
@@ -483,13 +483,13 @@ Is there an obstacle?
 
 ### Juan Esteban Zuluaga
 What did you do last week?
-- 
+- Verified my part of the project and its compatibility when merging.
 
 What will you do this week?
-- 
+- I will continue with the verification.
 
 Is there an obstacle?
-- 
+- No
 
 ### Felipe Castro Jaimes
 What did you do last week?
