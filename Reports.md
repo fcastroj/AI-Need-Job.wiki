@@ -348,13 +348,14 @@ Is there an obstacle?
 ## Weekly 12: 2025-04-22
 ### Arturo Murgueytio
 What did you do last week?
--  
+-  I worked on the new data model
+
 
 What will you do this week?
-- 
+- I will progress in my assigned requirements
 
 Is there an obstacle?
-- 
+- No
 
 ### Juan Esteban Zuluaga
 What did you do last week?
@@ -379,13 +380,13 @@ Is there an obstacle?
 ## Weekly 13: 2025-04-29
 ### Arturo Murgueytio
 What did you do last week?
--  
+-  I finished my assigned requirements
 
 What will you do this week?
-- 
+- I will progress in my assigned requirements
 
 Is there an obstacle?
-- 
+- No
 
 ### Juan Esteban Zuluaga
 What did you do last week?
@@ -410,13 +411,13 @@ Is there an obstacle?
 ## Weekly 14: 2025-05-06
 ### Arturo Murgueytio
 What did you do last week?
--  
+-  I finished my assigned requirements
 
 What will you do this week?
-- 
+- I will progress in my assigned requirements
 
 Is there an obstacle?
-- 
+- No
 
 ### Juan Esteban Zuluaga
 What did you do last week?
@@ -441,13 +442,13 @@ Is there an obstacle?
 ## Weekly 15: 2025-05-13
 ### Arturo Murgueytio
 What did you do last week?
--  
+-  I finished my assigned requirements
 
 What will you do this week?
-- 
+- I will progress in my assigned requirements
 
 Is there an obstacle?
-- 
+- No
 
 ### Juan Esteban Zuluaga
 What did you do last week?
@@ -472,13 +473,13 @@ Is there an obstacle?
 ## Weekly 16: 2025-05-20
 ### Arturo Murgueytio
 What did you do last week?
--  
+-  I finished my assigned requirements
 
 What will you do this week?
-- 
+- I will progress in my assigned requirements
 
 Is there an obstacle?
-- 
+- No
 
 ### Juan Esteban Zuluaga
 What did you do last week?
